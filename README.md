@@ -11,7 +11,10 @@ Generate revenue reports
 Analyze customer purchasing behavior
 Monitor remaining stock after orders
 Identify bestselling books and top customers
+
+
 Database Schema
+
 Tables Used
 Books
 Book_ID
@@ -21,25 +24,33 @@ Genre
 Published_Year
 Price
 Stock
+
 Customers
+
 Customer_ID
 Name
 Email
 Phone
 City
 Country
+
 Orders
+
 Order_ID
 Customer_ID
 Book_ID
 Order_Date
 Quantity
 Total_Amount
+
 Technologies Used
+
 SQL
 PostgreSQL / MySQL (update based on what you used)
 CSV Data Import
+
 SQL Concepts Applied
+
 CREATE TABLE
 PRIMARY KEY / FOREIGN KEY
 SELECT Queries
@@ -50,7 +61,9 @@ HAVING
 Aggregate Functions (SUM, AVG, COUNT)
 INNER JOIN / LEFT JOIN
 Data Analysis Queries
+
 Sample Business Insights
+
 Total revenue generated from all orders
 Most frequently ordered book
 Top spending customer
